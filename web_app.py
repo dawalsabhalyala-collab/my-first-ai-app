@@ -6,6 +6,17 @@ from groq import Groq
 def call_cloud_ai_analyzer(review_text, api_key):
     try:
         client = Groq(api_key=api_key.strip())
+        
+        # Groq se khud hi active models ki list mangwana
+        models_list = client.models.list()
+        active_model = "llama3-8b-8192" # backup default
+        
+        for m in models_list.data:
+            mid = m.id.lower()
+            if ("llama" in mid or "qwen" in mid or "gemma" in mid or "gpt" in mid) and "whisper" not in mid and "guard" not in mid:
+                active_model = m.id
+                break
+
         system_instruction = (
             "Analyze the customer review and output strictly valid JSON with keys: "
             '"Sentiment" (Positive, Negative, or Neutral), "Topic" (2-3 words), and "Suggestion" (1-2 sentences).'
@@ -15,7 +26,7 @@ def call_cloud_ai_analyzer(review_text, api_key):
                 {"role": "system", "content": system_instruction},
                 {"role": "user", "content": review_text}
             ],
-            model="llama-3.3-70b-versatile",
+            model=active_model,
             temperature=0.2,
             response_format={"type": "json_object"}
         )
