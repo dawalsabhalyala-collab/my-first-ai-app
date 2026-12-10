@@ -2,7 +2,7 @@
 
 An automated, 24/7 cloud-deployed AI sentiment and feedback analysis dashboard built for high-volume e-commerce brands, restaurants, and service businesses.
 
-🔗 **Live 24/7 Web App:** [Launch Enterprise AI Analyzer](https://streamlit.app)
+🔗 **Live 24/7 Web App:** [Launch Enterprise AI Analyzer]([https://streamlit.app](https://dawalsabhalyala-collab-g5fhfhjwanz8p9am3zxtpr.streamlit.app/))
 
 
 ---
