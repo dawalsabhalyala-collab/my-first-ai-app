@@ -15,7 +15,7 @@ def call_cloud_ai_analyzer(review_text, api_key):
                 {"role": "system", "content": system_instruction},
                 {"role": "user", "content": review_text}
             ],
-            model="llama-3.1-8b-instant",
+            model="llama-3.3-70b-versatile",
             temperature=0.2,
             response_format={"type": "json_object"}
         )
