@@ -1,42 +1,28 @@
 import streamlit as st
 import json
-import urllib.request
 import pandas as pd
+from groq import Groq
 
 def call_cloud_ai_analyzer(review_text, api_key):
-    url = "https://groq.com"
-    system_instruction = (
-        "Analyze the customer review and output strictly valid JSON with keys: "
-        '"Sentiment" (Positive, Negative, or Neutral), "Topic" (2-3 words), and "Suggestion" (1-2 sentences).'
-    )
-    body = {
-        "model": "llama-3.1-8b-instant",
-        "messages": [
-            {"role": "system", "content": system_instruction},
-            {"role": "user", "content": review_text}
-        ],
-        "temperature": 0.2
-    }
     try:
-        req = urllib.request.Request(
-            url, 
-            data=json.dumps(body).encode('utf-8'), 
-            headers={
-                'Content-Type': 'application/json',
-                'Authorization': f'Bearer {api_key}',
-                'User-Agent': 'Mozilla/5.0'
-            }
+        client = Groq(api_key=api_key.strip())
+        system_instruction = (
+            "Analyze the customer review and output strictly valid JSON with keys: "
+            '"Sentiment" (Positive, Negative, or Neutral), "Topic" (2-3 words), and "Suggestion" (1-2 sentences).'
         )
-        with urllib.request.urlopen(req) as response:
-            res_json = json.loads(response.read().decode('utf-8'))
-            raw_res = res_json['choices'][0]['message']['content'].strip()
-            if "```" in raw_res:
-                raw_res = raw_res.split("```")[1]
-                if raw_res.startswith("json"):
-                    raw_res = raw_res[4:].strip()
-            return json.loads(raw_res)
+        chat_completion = client.chat.completions.create(
+            messages=[
+                {"role": "system", "content": system_instruction},
+                {"role": "user", "content": review_text}
+            ],
+            model="llama-3.1-8b-instant",
+            temperature=0.2,
+            response_format={"type": "json_object"}
+        )
+        raw_res = chat_completion.choices[0].message.content
+        return json.loads(raw_res)
     except Exception as e:
-        return {"Sentiment": "Neutral", "Topic": "Notice", "Suggestion": f"Check API Key. Error: {str(e)}"}
+        return {"Sentiment": "Neutral", "Topic": "Notice", "Suggestion": f"Error: {str(e)}"}
 
 if "review_history" not in st.session_state:
     st.session_state.review_history = []
