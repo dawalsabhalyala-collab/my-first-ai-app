@@ -1,20 +1,17 @@
 # ✨ ReviewPulse 3D Luxury — AI Hospitality & Table Loyalty SaaS
 
-[![🚀 Live Customer Portal](https://shields.io🚀_LIVE_APP-Customer_QR_Portal-10B981?style=for-the-badge)](https://reviewpulse-3d-luxury.streamlit.app)
-[![🔐 Owner Admin Hub](https://shields.io🔐_ADMIN_HUB-Owner_Intelligence-F59E0B?style=for-the-badge)](https://streamlit.app)
-
 > **Turn a simple store QR-code feedback form into a high-value B2B SaaS platform** combining private AI-powered guest recovery, multilingual hospitality replies, and an interactive HTML5 Table Party Lounge.
 
 ---
 
 ## 🌐 Direct Live Links (1-Click Open)
-* **🌟 Public Customer QR Portal:** https://reviewpulse-3d-luxury.streamlit.app
-* **🔐 Secret Owner Admin Dashboard:** https://streamlit.app  
+* **🌟 Public Customer QR Portal:** <https://streamlit.app>
+* **🔐 Secret Owner Admin Dashboard:** <https://streamlit.app>  
   *(Demo Login — Username: `admin` | Passcode: `admin123`)*
 
 ---
 
-## 🎯 Key Features & Architecture
+## 🎯 Key Features & Modular Architecture
 1. **Multilingual Groq AI Engine (`backend/ai_engine.py`)**:
    * Auto-detects active Groq LLM models (`llama-3.1-8b-instant` / `llama-3.3-70b-versatile`) with cached fast inference.
    * Detects customer language (**English, Hindi, Hinglish, and Kannada**) and crafts a heartwarming luxury response in the exact same language.
@@ -32,3 +29,4 @@
 
 ## 🛠️ Tech Stack
 `Python` • `Streamlit` • `Groq Cloud LLM` • `Pandas` • `HTML5 Canvas` • `CSS3 3D` • `Web Audio API`
+
