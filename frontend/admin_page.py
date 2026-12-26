@@ -19,17 +19,15 @@ def render_admin_page():
 
         col1, col2, col3 = st.columns([1, 2, 1])
         with col2:
-            st.markdown('<div class="luxury-card">', unsafe_allow_html=True)
             st.subheader("Executive Login")
             user = st.text_input("Admin Username", placeholder="admin")
             pwd = st.text_input("Passcode", type="password", placeholder="••••••••")
             if st.button("Unlock Analytics Hub"):
-                if user == ADMIN_USER and pwd == ADMIN_PASS:
+                if user.strip().lower() == ADMIN_USER and pwd.strip() == ADMIN_PASS:
                     st.session_state.admin_authenticated = True
                     st.rerun()
                 else:
                     st.error("Invalid credentials. Access denied.")
-            st.markdown('</div>', unsafe_allow_html=True)
         return
 
     # Authenticated Dashboard
@@ -72,17 +70,14 @@ def render_admin_page():
     # Charts & Priority Action Alerts
     c1, c2 = st.columns([1.2, 1.8])
     with c1:
-        st.markdown('<div class="luxury-card">', unsafe_allow_html=True)
         st.subheader("📈 Sentiment Breakdown")
         if total_reviews:
             sent_counts = df["Sentiment"].value_counts()
             st.bar_chart(sent_counts, color="#10B981")
         else:
             st.info("No feedback data yet.")
-        st.markdown('</div>', unsafe_allow_html=True)
 
     with c2:
-        st.markdown('<div class="luxury-card">', unsafe_allow_html=True)
         st.subheader("⚡ Priority Owner Action Alerts")
         if total_reviews:
             for _, row in df.head(4).iterrows():
@@ -90,10 +85,8 @@ def render_admin_page():
                 st.markdown(f"**{badge} [{row['Topic']}] ({row['Customer Name']} — {row['Rating']}★):** {row['Owner Action']}")
         else:
             st.info("Action items will appear here automatically.")
-        st.markdown('</div>', unsafe_allow_html=True)
 
     # Searchable Ledger + 1-Click CSV Export
-    st.markdown('<div class="luxury-card">', unsafe_allow_html=True)
     s_col1, s_col2 = st.columns([3, 1])
     with s_col1:
         search_q = st.text_input("🔍 Search Feedback, Topic, Language, or Customer", placeholder="Type keyword...")
@@ -113,4 +106,3 @@ def render_admin_page():
         filtered_df = df[mask]
 
     st.dataframe(filtered_df, use_container_width=True, hide_index=True)
-    st.markdown('</div>', unsafe_allow_html=True)
