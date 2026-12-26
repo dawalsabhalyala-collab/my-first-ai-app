@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <div class="game-shell">
+    <div class="header">
+      <h2>🔥 VIP Table Party Lounge — Jab Tak Order Aaye!</h2>
+      <p>Sound ON rakho! Add your gang, spin the wheel &amp; decide who pays today!</p>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="switchTab('bill', this)">💸 Bill Kaun Dega?</button>
+      <button class="tab-btn" onclick="switchTab('dare', this)">🌶️ Spicy Truth &amp; Dare</button>
+      <button class="tab-btn" onclick="switchTab('bomb', this)">💣 Pass The Bomb</button>
+    </div>
+
+    <div id="bill" class="panel active">
+      <div style="margin-bottom:10px; color:#FDE68A;">2 se 8 doston ke naam add karo — <strong>jis par arrow rukega, treat + twist uski!</strong></div>
+      <div class="add-row">
+        <input type="text" id="friend-name" class="friend-input" placeholder="Dost ka naam likho..." maxlength="16" onkeypress="if(event.key==='Enter') addFriend()">
+        <button class="add-btn" onclick="addFriend()">+ Add</button>
+      </div>
+      <div class="chips" id="friend-chips"></div>
+      <div class="wheel-wrapper">
+        <div class="pointer"></div>
+        <canvas id="wheelCanvas" width="250" height="250"></canvas>
+      </div>
+      <button class="spin-cta" id="spinBtn" onclick="spinBillWheel()">🎡 SPIN FOR TREAT!</button>
+      <div id="bill-result" class="result-box"></div>
+    </div>
+
+    <div id="dare" class="panel">
+      <div style="color:#FDE68A;">Truth ya Dare choose karo — agar dare se dare toh <strong>Penalty</strong> dabao!</div>
+      <div class="dare-card" id="dare-text">👇 Neeche button dabao aur table ka mahaul garam karo!</div>
+      <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+        <button class="spin-cta" style="background:#10B981; color:#FFF;" onclick="nextPrompt('truth')">🤫 Spicy Truth</button>
+        <button class="spin-cta" style="background:#F59E0B; color:#064E3B;" onclick="nextPrompt('dare')">🔥 Crazy Dare</button>
+        <button class="spin-cta" style="background:#EF4444; color:#FFF;" onclick="nextPrompt('penalty')">🍺 Chicken Out!</button>
+      </div>
+    </div>
+
+        <div id="bomb" class="panel">
+      <div style="color:#FDE68A; margin-bottom:8px;">
+        Apna naam tap karke bomb aage pass karo — <strong>jiski turn par phata, treat uski!</strong>
+      </div>
+      <div id="bomb-player-display" style="font-size:1.35rem; font-weight:900; color:#34D399; margin-bottom:6px;">
+        Ready to Start!
+      </div>
+      <div class="bomb-circle" id="bomb-ui">💣<span style="font-size:0.85rem; color:#FCA5A5;" id="bomb-status">READY</span></div>
+      <button class="spin-cta" id="bomb-btn" onclick="handleBombClick()">🔥 Start Bomb Game!</button>
+      <div id="bomb-result" class="result-box"></div>
+    </div>
+
+</body>
+</html>

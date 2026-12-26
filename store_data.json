@@ -1,0 +1,80 @@
+{
+  "branding": {
+    "shop_name": "The Velvet Bean & Bistro",
+    "tagline": "Artisanal Coffee, Crafted Dining & Warm Hospitality"
+  },
+  "reviews": [
+    {
+      "Customer Name": "joye Hitman",
+      "Rating": 1,
+      "Feedback": "accha nahi phaka hai",
+      "Language": "English",
+      "Sentiment": "Negative",
+      "CSAT": 19,
+      "Topic": "Guest Experience",
+      "Owner Action": "Follow up personally with guest feedback and review shift operations.",
+      "AI Reply": "Thank you so much, joye Hitman! Your thoughtful words mean the world to our team, and we look forward to welcoming you back soon.",
+      "Time": "2026-12-26 20:09"
+    },
+    {
+      "Customer Name": "amina",
+      "Rating": 5,
+      "Feedback": "good excellent",
+      "Language": "English",
+      "Sentiment": "Positive",
+      "CSAT": 95,
+      "Topic": "Guest Experience",
+      "Owner Action": "Follow up personally with guest feedback and review shift operations.",
+      "AI Reply": "Thank you so much, amina! Your thoughtful words mean the world to our team, and we look forward to welcoming you back soon.",
+      "Time": "2026-12-26 19:46"
+    },
+    {
+      "Customer Name": "awwasa",
+      "Rating": 1,
+      "Feedback": "not good",
+      "Language": "English",
+      "Sentiment": "Negative",
+      "CSAT": 19,
+      "Topic": "Guest Experience",
+      "Owner Action": "Follow up personally with guest feedback and review shift operations.",
+      "AI Reply": "Thank you so much, awwasa! Your thoughtful words mean the world to our team, and we look forward to welcoming you back soon.",
+      "Time": "2026-12-26 19:45"
+    },
+    {
+      "Customer Name": "dawal",
+      "Rating": 5,
+      "Feedback": "acha service hai",
+      "Language": "English",
+      "Sentiment": "Positive",
+      "CSAT": 95,
+      "Topic": "Guest Experience",
+      "Owner Action": "Follow up personally with guest feedback and review shift operations.",
+      "AI Reply": "Thank you so much, dawal! Your thoughtful words mean the world to our team, and we look forward to welcoming you back soon.",
+      "Time": "2026-12-24 21:04"
+    },
+    {
+      "Time": "2026-12-24 11:30",
+      "Customer Name": "Aarav Sharma",
+      "Rating": 5,
+      "Language": "Hinglish",
+      "Feedback": "Cold brew aur truffle fries ekdum mast the! Ambience bhi kaafi luxury hai.",
+      "Sentiment": "Positive",
+      "CSAT": 96,
+      "Topic": "Coffee & Ambience",
+      "Owner Action": "Maintain cold brew batch quality and feature truffle fries as a combo.",
+      "AI Reply": "Shukriya Aarav ji! Aapko hamari cold brew aur truffle fries pasand aaye, yeh sunke dil khush ho gaya. Agli baar phir zaroor padhariye!"
+    },
+    {
+      "Time": "2026-12-24 14:15",
+      "Customer Name": "Priya Nair",
+      "Rating": 3,
+      "Language": "English",
+      "Feedback": "Pasta was delicious, though the waiting time during lunch rush was slightly long.",
+      "Sentiment": "Neutral",
+      "CSAT": 68,
+      "Topic": "Service Wait Time",
+      "Owner Action": "Add an extra prep runner during the 1 PM–3 PM peak lunch window.",
+      "AI Reply": "Thank you so much for your kind words about our pasta, Priya! We sincerely appreciate your patience during the lunch rush and are speeding up our kitchen workflow for your next visit."
+    }
+  ]
+}
