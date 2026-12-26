@@ -1,15 +1,15 @@
 # ✨ ReviewPulse 3D Luxury — AI Hospitality & Table Loyalty SaaS
 
-[![🚀 Live Customer Portal](https://shields.io🚀_LIVE_DEMO-Customer_QR_Portal-10B981?style=for-the-badge)](https://streamlit.app)
+[![🚀 Live Customer Portal](https://shields.io🚀_LIVE_APP-Customer_QR_Portal-10B981?style=for-the-badge)](https://reviewpulse-3d-luxury.streamlit.app)
 [![🔐 Owner Admin Hub](https://shields.io🔐_ADMIN_HUB-Owner_Intelligence-F59E0B?style=for-the-badge)](https://streamlit.app)
 
 > **Turn a simple store QR-code feedback form into a high-value B2B SaaS platform** combining private AI-powered guest recovery, multilingual hospitality replies, and an interactive HTML5 Table Party Lounge.
 
 ---
 
-## 🌐 Direct Live Links (Click to Open)
-* **🌟 Public Customer QR Portal:** [https://streamlit.app](https://streamlit.app)
-* **🔐 Secret Owner Admin Dashboard:** [https://streamlit.app](https://streamlit.app)  
+## 🌐 Direct Live Links (1-Click Open)
+* **🌟 Public Customer QR Portal:** https://reviewpulse-3d-luxury.streamlit.app
+* **🔐 Secret Owner Admin Dashboard:** https://streamlit.app  
   *(Demo Login — Username: `admin` | Passcode: `admin123`)*
 
 ---
@@ -32,4 +32,3 @@
 
 ## 🛠️ Tech Stack
 `Python` • `Streamlit` • `Groq Cloud LLM` • `Pandas` • `HTML5 Canvas` • `CSS3 3D` • `Web Audio API`
-
