@@ -10,8 +10,8 @@ readme = f"""# ✨ ReviewPulse 3D Luxury — AI Hospitality & Table Loyalty SaaS
 ---
 
 ## 🌐 Direct Live Links (1-Click Open)
-* **🌟 Public Customer QR Portal:** <{base}>
-* **🔐 Secret Owner Admin Dashboard:** <{admin}>  
+* **🌟 Public Customer QR Portal:** <{[base](https://reviewpulse-3d-luxury.streamlit.app)}>
+* **🔐 Secret Owner Admin Dashboard:** <{[admin](https://reviewpulse-3d-luxury.streamlit.app)}>  
   *(Demo Login — Username: `admin` | Passcode: `admin123`)*
 
 ---
